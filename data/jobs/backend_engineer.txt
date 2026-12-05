@@ -1,0 +1,4 @@
+Backend Software Engineer
+Build scalable backend services and REST APIs. Requirements: Java or Go, Spring Boot,
+relational databases (PostgreSQL), message queues such as Kafka, Docker and Kubernetes.
+Write unit tests and take part in code reviews.

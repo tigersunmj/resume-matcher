@@ -1,0 +1,3 @@
+Product Analyst
+Partner with product managers to measure feature impact. Design and analyze A/B tests,
+define metrics, write SQL, and build dashboards. Statistics background preferred.

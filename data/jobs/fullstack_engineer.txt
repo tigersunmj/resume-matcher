@@ -1,0 +1,3 @@
+Full-Stack Engineer
+Own features end to end: React + TypeScript on the frontend, Node.js services and a
+PostgreSQL database on the backend. Write tests and ship with Docker.

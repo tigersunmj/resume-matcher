@@ -1,0 +1,5 @@
+Research Engineer, Question Answering
+You will build systems that find the passages most likely to answer a user's question in a
+very large document collection, and order them so the best evidence comes first.
+You will train models that represent questions and passages as vectors, compare them with
+classical keyword ranking, and measure answer quality offline. Publications are a plus.

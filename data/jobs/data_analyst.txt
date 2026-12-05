@@ -1,0 +1,3 @@
+Data Analyst
+Turn business questions into analysis. Write SQL, build dashboards in Tableau or Power BI,
+and present insights to stakeholders. Strong Excel skills required. Python is a plus.

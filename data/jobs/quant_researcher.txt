@@ -1,0 +1,4 @@
+Quantitative Researcher
+Develop and backtest systematic trading strategies. Strong background in probability,
+statistics and time series. Programming in Python and C++. Experience with derivatives
+or options pricing is a plus.

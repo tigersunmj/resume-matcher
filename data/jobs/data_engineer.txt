@@ -1,0 +1,3 @@
+Data Engineer
+Build and maintain data pipelines. Requirements: SQL, Python, Spark, Airflow,
+cloud data warehouse (Snowflake or BigQuery), streaming with Kafka.

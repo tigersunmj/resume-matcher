@@ -1,0 +1,3 @@
+Search & NLP Engineer
+Improve search ranking and relevance. Work on information retrieval (BM25, learning to rank),
+text embeddings and semantic search. Requirements: Python, NLP, PyTorch, Elasticsearch.

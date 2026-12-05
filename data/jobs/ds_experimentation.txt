@@ -1,0 +1,4 @@
+Data Scientist, Experimentation
+Own the experimentation platform for a consumer app. Design A/B tests, choose metrics,
+estimate treatment effects and explain results to product teams. Requirements: SQL,
+statistics (hypothesis testing, causal inference), Python or R.

@@ -1,0 +1,3 @@
+DevOps / Site Reliability Engineer
+Run cloud infrastructure on AWS. Requirements: Linux, Kubernetes, Docker, Terraform,
+CI/CD pipelines, monitoring and alerting. Scripting in Python or Bash.
