@@ -1,0 +1,4 @@
+Data Scientist Intern
+We are looking for a data science intern to build machine learning models in Python.
+Requirements: Python, pandas, scikit-learn, SQL, statistics, A/B testing.
+Experience with NLP or text mining is a plus. Familiarity with AWS preferred.
