@@ -2,6 +2,8 @@
 
 CS 410 (Text Information Systems), Fall 2026 course project — Mengjia Sun (msun57)
 
+**Tutorial video:** https://mediaspace.illinois.edu/media/t/1_n49pod6l
+
 Paste in a resume and a job description, and the tool tells you three things:
 
 1. **An overall match score (0–100)**
