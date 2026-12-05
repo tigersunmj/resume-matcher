@@ -1,0 +1,9 @@
+Jordan Lee
+Skills
+JavaScript, React, Node.js, HTML, CSS, MongoDB
+Experience
+Frontend Developer Intern, WebWorks
+- Built responsive web pages in React
+- Wrote REST APIs with Node.js and Express
+Education
+B.S. Computer Science

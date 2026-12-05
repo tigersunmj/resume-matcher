@@ -1,0 +1,12 @@
+Daniel Kim
+Experience
+Quantitative Research Intern, Prop Trading Firm
+- Researched short-horizon signals on equity futures and backtested them over 10 years of tick data
+- Wrote a low-latency order book simulator in C++
+- Fitted volatility models for options pricing
+Projects
+Monte Carlo pricing of exotic options under stochastic volatility
+Skills
+Python, C++, NumPy, pandas, probability, stochastic calculus, time series
+Education
+B.S. Mathematics and Computer Science

@@ -1,0 +1,14 @@
+Priya Raman
+Summary
+Machine learning engineer focused on training and deploying deep learning models.
+Experience
+ML Engineer Intern, VisionAI
+- Trained image classification networks in PyTorch and served them behind a FastAPI service in Docker
+- Moved model training jobs to AWS SageMaker and cut training cost by 30%
+- Built a feature pipeline in Spark for 50M daily events
+Projects
+Fine-tuned a transformer for document classification; tracked experiments with MLflow
+Skills
+Python, PyTorch, TensorFlow, Docker, AWS, Spark, Git, Linux
+Education
+M.S. Computer Science

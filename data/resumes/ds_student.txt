@@ -1,0 +1,13 @@
+Alex Chen
+Summary
+Statistics student interested in machine learning and NLP.
+Skills
+Python, pandas, scikit-learn, SQL, R, Tableau
+Experience
+Data Analyst Intern, Acme Corp
+- Built a churn prediction model in Python with scikit-learn
+- Designed and analyzed A/B testing experiments for the pricing team
+Projects
+Text classification of product reviews using TF-IDF and logistic regression
+Education
+B.S. Statistics, University of Illinois

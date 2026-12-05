@@ -1,0 +1,12 @@
+Kevin Wu
+Experience
+Software Engineer Intern, PayStream
+- Built Java Spring Boot microservices for payment processing, handling 2k requests per second
+- Added Kafka consumers for transaction events and wrote integration tests with JUnit
+- Deployed services to Kubernetes through a Jenkins CI/CD pipeline
+Projects
+Distributed key-value store in Go with Raft consensus
+Skills
+Java, Go, Spring, PostgreSQL, Redis, Kafka, Docker, Kubernetes, Git
+Education
+B.S. Computer Engineering

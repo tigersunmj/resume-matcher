@@ -1,0 +1,10 @@
+Maria Gomez
+Experience
+Business Intelligence Intern, RetailCo
+- Wrote SQL queries against the sales warehouse and built weekly Tableau dashboards for store managers
+- Automated monthly reporting in Excel with pivot tables and VBA, saving 6 hours a month
+- Presented findings on regional sales trends to the operations team
+Skills
+SQL, Excel, Tableau, Power BI, basic Python
+Education
+B.S. Economics, minor in Statistics

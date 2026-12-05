@@ -1,0 +1,10 @@
+Marcus Johnson
+Experience
+Site Reliability Intern, CloudNine
+- Managed Kubernetes clusters on AWS and wrote Terraform for infrastructure
+- Built GitHub Actions pipelines for build, test and deploy
+- Set up Prometheus and Grafana alerting, reducing incident response time
+Skills
+Linux, Bash, Docker, Kubernetes, Terraform, AWS, Python, Git
+Education
+B.S. Computer Science

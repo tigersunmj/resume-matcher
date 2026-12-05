@@ -1,0 +1,14 @@
+Wei Zhang
+Summary
+Researcher working on language models and text retrieval.
+Research Experience
+Research Assistant, Language Technologies Lab
+- Trained dense retrievers for open-domain question answering and compared them to a BM25 baseline
+- Built a semantic search demo over 2M research abstracts with sentence embeddings and a vector index
+- Fine-tuned transformer models with the Hugging Face library
+Publications
+Two workshop papers on query expansion for passage ranking
+Skills
+Python, PyTorch, Hugging Face, Elasticsearch, Linux
+Education
+M.S. Computer Science (language technologies track)

@@ -1,0 +1,12 @@
+Rachel Nguyen
+Summary
+High school math teacher moving into analytics.
+Experience
+Mathematics Teacher, Lincoln High School (5 years)
+- Analyzed test score data for 600 students to find which topics needed reteaching, and reported results to the principal
+- Fitted simple regression models to predict end-of-year scores from quiz results
+- Built a grade-tracking spreadsheet with charts used by the whole math department
+Projects
+Data analytics certificate capstone: cleaned a city bike-share dataset with SQL and made a dashboard of ridership by season
+Education
+B.A. Mathematics

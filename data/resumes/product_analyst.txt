@@ -1,0 +1,10 @@
+Olivia Brown
+Experience
+Product Analyst Intern, AppWorks
+- Ran experiments on onboarding flows and measured lift in day-7 retention
+- Defined product metrics and wrote SQL to track funnel conversion
+- Built Looker and Tableau dashboards for the growth team
+Skills
+SQL, Python, Tableau, experimentation, statistics
+Education
+B.S. Cognitive Science

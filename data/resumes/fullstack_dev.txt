@@ -1,0 +1,10 @@
+Tom Becker
+Experience
+Full-Stack Developer Intern, ShopLocal
+- Built the customer-facing storefront in React with TypeScript
+- Wrote the order service in Node.js with a PostgreSQL database and REST endpoints
+- Added Jest and integration tests; deployed with Docker
+Skills
+TypeScript, JavaScript, React, Node.js, PostgreSQL, HTML, CSS, Docker, Git
+Education
+B.S. Computer Science

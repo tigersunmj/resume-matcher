@@ -1,0 +1,10 @@
+Lena Fischer
+Experience
+Data Engineering Intern, StreamMedia
+- Built batch ETL jobs in PySpark and scheduled them with Airflow
+- Modeled the analytics warehouse in Snowflake using dbt
+- Set up Kafka topics to ingest clickstream data in near real time
+Skills
+Python, SQL, Spark, Airflow, dbt, Snowflake, Kafka, AWS, Docker
+Education
+B.S. Information Systems
